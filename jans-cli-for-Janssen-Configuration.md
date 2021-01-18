@@ -4,47 +4,49 @@ Janssen project introduces jans-cli, a Command Line Interface (CLI) for configur
 
 This will be a series of pages focuses on using menu driven interactive mode to perform various configuration activities. This is a simple interface and its operations are intuitive. To make it further easier, this page mainly discusses the common details applicable to all configurations settings.
     
-1. There are two levels of menu options at level one it has following configuration options,
+1. There are two levels of menu options and at level one it has following configuration option:
      
-	Main Menu
-	---------
-	1 Attribute
+	**Main Menu**
 
-	2 Default Authentication Method
+	**------- -------**
 
-	3 Cache Configuration
+		1 Attribute
 
-	4 Cache Configuration – Memcached
+		2 Default Authentication Method
 
-	5 Cache Configuration – Redis
+		3 Cache Configuration
 
-	6 Cache Configuration – in-Memory
+		4 Cache Configuration – Memcached
+
+		5 Cache Configuration – Redis
+
+		6 Cache Configuration – in-Memory
 	
-	7 Cache Configuration – Native-Persistence
+		7 Cache Configuration – Native-Persistence
 	
-	8 Configuration – Properties
+		8 Configuration – Properties
 	
-	9 Configuration – Fido2
+		9 Configuration – Fido2
 	
-	10 Configuration – SMTP
+		10 Configuration – SMTP
 	
-	11 Configuration – Logging
+		11 Configuration – Logging
 	
-	12 Configuration – JWK - JSON Web Key (JWK)
+		12 Configuration – JWK - JSON Web Key (JWK)
 	
-	13 Custom Scripts
+		13 Custom Scripts
 	
-	14 Database - LDAP configuration
+		14 Database - LDAP configuration
 	
-	15 Database - Couchbase configuration
+		15 Database - Couchbase configuration
 	
-	16 OAuth - OpenID Connect - Clients
+		16 OAuth - OpenID Connect - Clients
 	
-	17 OAuth - OpenID Connect - Sector Identifiers
+		17 OAuth - OpenID Connect - Sector Identifiers
 	
-	18 OAuth - UMA Resources
+		18 OAuth - UMA Resources
 	
-	19 OAuth - Scopes
+		19 OAuth - Scopes
 
 1. On the next level, each of these categories has a smaller sub menu to manage (retrieve, add, update and/ or delete) different supported configurations settings related to the particular category. During menu display each option is given a number and to select a particular option input the corresponding number. 
 1. While performing the configuration the brief description and its expected type of value (string, boolean, integer etc.) of each prompted value is displayed for the user’s  information. 
