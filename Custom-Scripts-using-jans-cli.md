@@ -1,8 +1,8 @@
 To perform the custom script related operations select option 13 from the main menu of jans-cli. The custom script sub menu has options to retrieve, add, update and delete the custom scripts.  
 
-*  There is an option to get the tabular list of all the custom scripts. This table displays a selection number,  scriptType, Name, enabled (true/ false) and inum of all scripts. To display all the details of script input the script number (from first column) in the selection choice. 
+1.  There is an option to get the tabular list of all the custom scripts. This table displays a selection number,  scriptType, Name, enabled (true/ false) and inum of all scripts. To display all the details of script input the script number (from first column) in the selection choice. 
 
-* Next option is to add a new script. On selection of this option the cli will sequentially prompt (one at a time) for around 17 mandatory and optional data related to the script. inum is the extensible resource identifier (XRI) i-number, which is the identifier to uniquely identify a script.
+1. Next option is to add a new script. On selection of this option the cli will sequentially prompt (one at a time) for around 17 mandatory and optional data related to the script. inum is the extensible resource identifier (XRI) i-number, which is the identifier to uniquely identify a script.
 
 	1. dn
 	1. Inum
@@ -31,8 +31,8 @@ To perform the custom script related operations select option 13 from the main m
 	1. modified [false]:
 	1. internal [false]:
 
-* After getting all the details jans-cli displays the input data and asks for user confirmation to continue with these data. On pressing y it will save the script and display all saved details. 
+1. After getting all the details jans-cli displays the input data and asks for user confirmation to continue with these data. On pressing y it will save the script and display all saved details. 
 
-* Update script option also works in a similar style. Using inum it retrieves the script first then all existing values will be displayed as default value on the prompt. User has the option to update the values. Besides updating these values the update script choice also gives users to add new simple and simple extended properties. Since it is an update option there will not be any default value of revision. The scriptError field and its sub-fields will be populated with error (if any) in the execution of the script. 
+1. Update script option also works in a similar style. Using inum it retrieves the script first then all existing values will be displayed as default value on the prompt. User has the option to update the values. Besides updating these values the update script choice also gives users to add new simple and simple extended properties. Since it is an update option there will not be any default value of revision. The scriptError field and its sub-fields will be populated with error (if any) in the execution of the script. 
 
-* [Click here](https://github.com/JanssenProject/home/wiki/jans-cli-for-Janssen-Configuration) for further details on using jans-cli.
+1. [Click here](https://github.com/JanssenProject/home/wiki/jans-cli-for-Janssen-Configuration) for further details on using jans-cli.
