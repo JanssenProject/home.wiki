@@ -1,4 +1,4 @@
-To perform the custom script related operations select option 13 from the main menu of jans-cli. The custom script sub menu has options to retrieve, add, update and delete the custom scripts.  
+jans-cli provides options to perform CRUD (Create, Read, Update and Delete) operations on the custom scripts. To perform the custom script related operations select option 13 from the main menu.
 
 1.  There is an option to get the tabular list of all the custom scripts. This table displays a selection number,  scriptType, Name, enabled (true/ false) and inum of all scripts. To display all the details of script input the script number (from first column) in the selection choice. 
 
