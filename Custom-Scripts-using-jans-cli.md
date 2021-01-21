@@ -35,4 +35,6 @@ jans-cli provides options to perform CRUD (Create, Read, Update and Delete) oper
 
 1. Update script option also works in a similar style. Using inum it retrieves the script first then all existing values will be displayed as default value on the prompt. User has the option to update the values. Besides updating these values the update script choice also gives users to add new simple and simple extended properties. Since it is an update option there will not be any default value of revision. The scriptError field and its sub-fields will be populated with error (if any) in the execution of the script. 
 
+1. Delete script option will delete script using its inum. It will prompt for inum of the script to delete it and then gets the user's confirmation to delete the script. 
+
 1. [Click here](https://github.com/JanssenProject/home/wiki/jans-cli-for-Janssen-Configuration) for further details on using jans-cli.
