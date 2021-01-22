@@ -49,7 +49,7 @@ This will be a series of pages focusing on using jans-cli to configure Janssen. 
 	
 		19 OAuth - Scopes
 
-1. On the next level, each of these categories has a smaller sub-menu to manage (retrieve, add, update and/ or delete) configuration settings related to the particular category. Each option has a number in the menu, and to select a particular option, the user can input the corresponding number. 
+1. On the next level, each of these categories has a smaller sub-menu to manage (retrieve, add, update and/ or delete) configuration settings related to the particular category. Each option has a number in the menu, and to select a particular option, the user should input the corresponding number. 
 1. The brief description and expected datatype (string, boolean, integer etc.) of each prompted value are displayed for the user’s information. 
 1. There will be several fields that will accept any value of a given type for the input field, like name, description. In contrast, some fields will accept values from a predefined set of values, like the script's programming language can only be either PYTHON or JAVASCRIPT. The correct value of the dataType field of an attribute should be one of the STRING, NUMERIC, BOOLEAN, BINARY, CERTIFICATE, DATE, and JSON. Similarly scriptType field can only have any one value out of the PERSON_AUTHENTICATION, INTROSPECTION, RESOURCE_OWNER_PASSWORD_CREDENTIALS, APPLICATION_SESSION, CACHE_REFRESH, UPDATE_USER, USER_REGISTRATION, CLIENT_REGISTRATION, ID_GENERATOR, UMA_RPT_POLICY, UMA_RPT_CLAIMS, UMA_CLAIMS_GATHERING, CONSENT_GATHERING, DYNAMIC_SCOPE, SPONTANEOUS_SCOPE, END_SESSION, POST_AUTHN, SCIM, CIBA_END_USER_NOTIFICATION, PERSISTENCE_EXTENSION and IDP. 
 
@@ -65,8 +65,7 @@ This will be a series of pages focusing on using jans-cli to configure Janssen. 
 	«boolean value indicating if script enabled. Type: boolean»
 
 	enabled  [false]:
-	To accept the default value, press enter key or input a new value & press enter key to change it.
-1. Besides the displayed number of the menu choices, it has up to three additional choices q, b, and w. Where q stands for Quit, b for back to the previous menu, and w to write the displayed information to a file. Upon selecting the w choice, the file name will be prompted. 
-1. certain questions should be answered with y/n values in lowercase. For example, continue? or the questions related to user confirmation like  Add SimpleCustomProperty? or Add SimpleExtendedCustomProperty? or Add another SimpleExtendedCustomProperty? etc. 
+	To accept the default value, press enter key and input a new value followed by enter key to change it.
+1. Just after completion of an operation from sub-menu the user can select further operations from the sub-menu and there may be up to three additional choices q, b, and w. Where q stands for Quit, b for back to the previous menu, and w to write the displayed information to a file. Upon selecting the w choice, the file name will be prompted. 
 1. While adding or updating a configuration setting after getting answers to all the questions, jans-cli will display all the input values and ask for the user’s confirmation to continue the selected operation with these values. 
 1. If you select to delete any configuration setting, you will be asked for its inum and then prompted for confirmation of the deletion (only once), and then the deletion will be performed. 
