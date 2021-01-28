@@ -36,6 +36,9 @@ The User sub-menu has following options:
 To query the details regarding user resources select option 1. In this option press enter for all the questions and it will details of all users. Use the count field to limit the number of users to be displayed.
 
 Use option 2 to add new users.  In this option the inum of the new user will be automatically generated and it is referred as id in these options of User sub-menu. The add user option asks several questions including Id (inum), resourceType, created, lastModified, location, externalId, userName, familyName, givenName, middleName, honorificPrefix, honorificSuffix, formatted, displayName, nickName, profileUrl, title, userType, preferredLanguage, locale, timezone, active  [false], password. 
+
 It also gives options to add Email, PhoneNumber, InstantMessagingAddress, Photo, Address, Group, Entitlement, Role and X509Certificate.
 
 After getting input for all the questions the CLI will display the input values and take user's confirmation to continue creating the user.
+
+The  update and delete user operations uses inum/ id to update/ delete the user. 
