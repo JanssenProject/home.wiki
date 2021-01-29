@@ -1,4 +1,4 @@
-scim-cli is bundled with jans-cli and it is useful to perform CRUD operations (create, read, update and delete) on user data. This article focuses on user management using scim-cli.  The scim-cli menu has following options:
+scim-cli is bundled with jans-cli and it is useful to perform CRUD operations (create, read, update and delete) on user, group, FIDO, FIDO2 device data. It also has option to discover available SCIM features and resources. This article focuses on user and group management using scim-cli.  The scim-cli menu has following options:
 
 	 Main Menu
 
