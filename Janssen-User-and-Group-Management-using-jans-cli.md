@@ -35,11 +35,9 @@ scim-cli is bundled with jans-cli and it is useful to perform CRUD operations (c
 
 Select option 1, to query details of existing user resources. In this option press enter for all the questions and it will display details of all the existing users. Use the count field to limit the number of users to be displayed.
 
-Use option 2 to add new users.  In this option just press enter for the id/ inum field as it will be automatically generated. The add user option asks several questions including Id (inum), resourceType, created, lastModified, location, externalId, userName, familyName, givenName, middleName, honorificPrefix, honorificSuffix, formatted, displayName, nickName, profileUrl, title, userType, preferredLanguage, locale, timezone, active  [false], password. 
+Use option 2 to add new users.  In this option just press enter for the id/ inum field as it will be automatically generated. The add user option asks several questions including Id (inum), resourceType, created, lastModified, location, externalId, userName, familyName, givenName, middleName, honorificPrefix, honorificSuffix, formatted, displayName, nickName, profileUrl, title, userType, preferredLanguage, locale, timezone, active  [false], password. There are options to add Email, PhoneNumber, InstantMessagingAddress, Photo, Address, Group, Entitlement, Role and X509Certificate.
 
-It also gives options to add Email, PhoneNumber, InstantMessagingAddress, Photo, Address, Group, Entitlement, Role and X509Certificate.
-
-After getting input for all the questions the CLI will display the input values and take user's confirmation to continue creating the user.
+After getting input for all the questions the CLI will display these values and asks for confirmation to continue the user creation.
 
 The  update and delete user operations uses inum/ id to update/ delete the user. 
 
@@ -63,7 +61,7 @@ Select option 1, to query details of existing group resources. In this option pr
 
 Use option 2 to add new group.  In this option just press enter for the id/ inum field as it will be automatically generated. The add group option asks several questions including id, resourceType, created, lastModified, location, displayName, Add Member($ref, type, display, value), Add another Member?. 
  
-After getting input for all the questions the CLI will display the input values and take user's confirmation to continue creating the group.
+After getting input for all the questions the CLI will display these input values and asks for confirmation to continue the group creation.
 
 This sub-menu also has option for update and delete group using id/ inum.
 
