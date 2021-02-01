@@ -63,5 +63,5 @@ Use option 2 to add new group.  In this option just press enter for the id/ inum
  
 After getting input for all the questions the CLI will display these input values and asks for confirmation to continue the group creation.
 
-This sub-menu also has option for update and delete group using id/ inum.
+This sub-menu also has option to update and delete group using id/ inum.
 
