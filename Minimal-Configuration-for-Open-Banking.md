@@ -1,0 +1,1 @@
+We need a configuration profile of Jans Auth-Server that minimizes services to the bare minimum. This wiki page will document the requirements. 
