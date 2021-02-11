@@ -4,9 +4,9 @@ The content and instructions in this document were tested on Ubuntu 18.04. If yo
 This document is organized in a few sections as:
 
 1. Required Tools
-   1. Java: Install Java Development Kit (JDK) 1.8+ (https://www.oracle.com/java/technologies/javase-downloads.html).  
-   1. Eclipse: Install Eclipse IDE for Enterprise Java Developers https://www.eclipse.org/downloads/packages/release/2020-12/r/eclipse-ide-enterprise-java-developers.
-   1. Download and setup latest Maven binaries https://maven.apache.org/download.cgi
+   1. Java: Install [Java Development Kit (JDK) 1.8+.](https://www.oracle.com/java/technologies/javase-downloads.html) 
+   1. Eclipse: [Install Eclipse IDE for Enterprise Java Developers.](https://www.eclipse.org/downloads/packages/release/2020-12/r/eclipse-ide-enterprise-java-developers)
+   1. Download and setup latest [Maven binaries.](https://maven.apache.org/download.cgi)
 
 1. Configuration and installation inside Eclipse:  Before starting the development, Eclipse requires some configuration of JDK, Maven and Git/ source codes, etc.
 
