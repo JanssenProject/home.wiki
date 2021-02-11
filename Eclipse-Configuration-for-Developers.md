@@ -35,4 +35,4 @@ This document is organized in a few sections as:
    1. Go to File-->Imports, then under the Maven section click “check out Maven Projects from SCM”. In the next dialog select git in SCM URL and paste the project’s github url (from https://github.com/GluuFederation/). 
    1. Another option is to download the project locally using git clone and then use “import Existing Maven Projects” from Maven Projects section (under File-->Imports)
 
-1. Compilation/ building WAR file: Right click on the project then move the pointer to Run as-->then  select Maven Install. 
+1. Compilation/ building WAR file: Right click on the project then move the pointer to Run as-->then  select Maven Install. The generated WAR can be used to test the customization.
