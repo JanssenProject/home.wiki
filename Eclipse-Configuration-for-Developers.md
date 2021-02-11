@@ -25,7 +25,7 @@ This document is organized in a few sections as:
 
    To install it, visit Windows-->Preferences and expand the Maven section. Select the Discovery option and click Open Catalog. In the pop up dialog go towards the bottom there will be an option for  Maven SCM handler(m2e-eGit) select it and click finish. 
 
-      [[https://github.com/JanssenProject/home/blob/main/images/eclipsewikiimages/4eclipsewiki.png|alt=ConfSCMConnectorInstall]]
+      [[https://github.com/JanssenProject/home/blob/main/images/eclipsewikiimages/4neweclipsewiki.png|alt=ConfSCMConnectorInstall]]
 
    Once the installation is complete, on the “check out as Maven project from SCM” dialog, there will be an option of git in SCM URL as follows.
 
