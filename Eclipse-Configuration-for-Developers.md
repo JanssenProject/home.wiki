@@ -1,4 +1,4 @@
-This guide discusses setting up Eclipse for the Janssen project. This guide is useful to developers in customizing the Janssen or any of its sub projects. 
+This guide discusses on how to configure Eclipse for the Janssen project. This guide is useful to developers in customizing the Janssen or any of its sub projects. 
 The content and instructions in this document were tested on Ubuntu 18.04. If you are using other operating systems, adjust the instructions accordingly. 
 
 This document is organized in a few sections as:
